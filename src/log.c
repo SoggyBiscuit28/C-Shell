@@ -1,4 +1,3 @@
-// ############## LLM Generated Code Begins ##############
 #include "log.h"
 #include <stdio.h>
 #include <string.h>
@@ -263,4 +262,3 @@ int try_handle_log(const char *line, char *exec_buf, size_t exec_buf_sz) {
     puts("Invalid Syntax!");
     return 1;
 }
-// ############## LLM Generated Code Ends ##############

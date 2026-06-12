@@ -1,4 +1,3 @@
-// ############## LLM Generated Code Begins ##############
 #include "../include/prompt.h"
 
 #include <unistd.h>
@@ -60,5 +59,4 @@ int print_identity(void) {
     fflush(stdout);
     return (n >= 0) ? 0 : 1;
 }
-// ############## LLM Generated Code Ends ##############
     

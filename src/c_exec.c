@@ -1,4 +1,3 @@
-// ############## LLM Generated Code Begins ##############
 #include "c_exec.h"
 #include "ctrl.h"
 #include "fg_bg.h"
@@ -461,4 +460,3 @@ int cexec_run_first_cmd_group_from_line(const char *line){
     free(slice);
     return r;
 }
-// ############## LLM Generated Code ends ##############

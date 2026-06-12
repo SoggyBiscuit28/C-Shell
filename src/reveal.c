@@ -1,4 +1,3 @@
-// ############## LLM Generated Code Begins ##############
 #include "reveal.h"
 #include "hop.h"
 #include <dirent.h>
@@ -268,4 +267,3 @@ int try_handle_reveal(const char *line) {
     }
     return rc;
 }
-// ############## LLM Generated Code Ends ##############

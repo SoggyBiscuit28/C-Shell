@@ -1,4 +1,3 @@
-// ############## LLM Generated Code Begins ##############
 #include <stdio.h>
 #include <ctype.h>
 #include <string.h>
@@ -145,4 +144,3 @@ int check_syntax(const char *s) {
     printf("Invalid Syntax!\n");
     return 1;
 }
-// ############## LLM Generated Code Ends ##############

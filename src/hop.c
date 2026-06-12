@@ -1,4 +1,3 @@
-// ############## LLM Generated Code Begins ##############
 #include "hop.h"
 
 #include <unistd.h>
@@ -134,4 +133,3 @@ int hop_get_prev(char *buf, size_t bufn) {
     buf[i] = '\0';
     return 1;
 }
-// ############## LLM Generated Code Ends ##############

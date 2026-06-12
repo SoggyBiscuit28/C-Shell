@@ -1,4 +1,3 @@
-// ############## LLM Generated Code Begins ##############
 #define _POSIX_C_SOURCE 200809L
 #define _XOPEN_SOURCE 700
 #include "fg_bg.h"
@@ -254,4 +253,3 @@ int bg_cmd(const char *jobno_opt) {
     printf("[%d] %s &\n", j->job_id, j->cmd);
     return 0;
 }
-// ############## LLM Generated Code Ends ##############

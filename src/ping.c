@@ -1,4 +1,3 @@
-// ############## LLM Generated Code Begins ##############
 #define _POSIX_C_SOURCE 200809L
 #define _XOPEN_SOURCE 700
 #include "ping.h"
@@ -43,4 +42,3 @@ int ping_cmd(const char *pid_str, const char *sig_str) {
     printf("Sent signal %d to process with pid %d\n", sig, (int)pid);
     return 0;
 }
-// ############## LLM Generated Code Ends ##############

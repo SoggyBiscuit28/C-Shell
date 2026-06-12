@@ -1,4 +1,3 @@
-// ############## LLM Generated Code Begins ##############
 #include "prompt.h"
 #include "input_parsing.h"
 #include "hop.h"
@@ -265,4 +264,3 @@ int main(void) {
     }
     return 0;
 }
-// ############## LLM Generated Code Ends ##############
